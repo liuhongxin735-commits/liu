@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>系统提示</title>
+<style>
+  html,body{margin:0;height:100%;background:#000;font-family:-apple-system,"HarmonyOS Sans",sans-serif;}
+  .mask{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;z-index:9999;}
+  .box{width:270px;background:#f2f2f2;border-radius:14px;overflow:hidden;text-align:center;box-shadow:0 10px 40px rgba(0,0,0,.4);}
+  .title{padding:19px 16px 4px;font-size:17px;font-weight:600;color:#000;}
+  .msg{padding:4px 16px 19px;font-size:13px;color:#333;line-height:1.4;}
+  .btn{border-top:.5px solid #c8c8c8;padding:11px;font-size:17px;color:#007aff;cursor:pointer;}
+</style>
+</head>
+<body>
+<div class="mask" id="m">
+  <div class="box">
+    <div class="title">William liu</div>
+    <div class="msg">此设备已被标记，请联系管理员。</div>
+    <div class="btn" onclick="document.getElementById('m').style.display='none'">好</div>
+  </div>
+</div>
+<script>
+  window.onload = function(){
+    document.getElementById('m').style.display = 'flex';
+  };
+</script>
+</body>
+</html>
